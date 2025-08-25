@@ -1,3 +1,6 @@
+> ⚠️ **Note**: This is a fork for visibility on my personal account.  
+> Main development happens at [Neures-1158/lachart_txt_parser](https://github.com/Neures-1158/lachart_txt_parser).
+> 
 # resp_metrics
 
 Cycle-by-cycle ventilatory metrics (BF, VT, VE, Ti, Te, Ttot, I:E, ...) computed from respiratory signals exported from ADInstruments LabChart.
